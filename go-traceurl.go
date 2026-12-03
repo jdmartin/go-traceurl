@@ -34,7 +34,7 @@ var (
 	showSourceLink = true
 	useCount       atomic.Int64
 	ugcPolicy      = bluemonday.UGCPolicy()
-	Version        = "2026.11.22.1"
+	Version        = "2026.12.03.1"
 )
 
 var allowedEndpoints = map[string]bool{
