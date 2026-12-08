@@ -1,6 +1,6 @@
 module go-traceurl
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/didip/tollbooth/v7 v7.0.2
